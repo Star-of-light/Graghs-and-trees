@@ -38,41 +38,6 @@ vector<vector<int>> dist(N + 1, vector<int>(N + 1, -1));
         }
         if(ans == 1e9){cout<< -1<<endl;}else{cout<<ans<<endl;}
     }
-// int N, M;
-// vector<int> adj;
-// bool has_edge;
-
-//     vector<vector<int>> dist(N + 1, vector<int>(N + 1, -1));
-
-
-//     pair<int, int> (u, v);
-//     int path_length = int d= dict[u][v];
-   
-//     vector<vector<int>>dist;
-//         dist[N + 1][N + 1] = -1;
-//         ans=
-//     if(u==v){
-//         ans = min(ans, 2 * d)
-//     }
-
-//     vector<int> adj[1005][26];
-//     bool has_edgde[1005][1005];
-//     char a, b, c;
-//     cin>> a>>b>>c;
-//        adj[a][c - 'a'].push_back(b);
-//     adj[b][c - 'a'].push_back(a);
-//     has_edge[a][b] = has_edge[b][a] = true;
-
-
-//         queue<pair<int, int>>q;
-//         push{1, N };
-//         dist[1][N] =0;
-//         while(!q.empty()){
-//             auto [u, v] = q.front();
-//             q.pop();
-//             int d = dist[u][v];
-
-//         }
 
 
 int main() {
